@@ -10,7 +10,7 @@ Pages below provide information how to install and configure environment with Do
 
 ## Contents
 
-* [DataNode Setup with Docker (Mac Linux)](https://github.com/OHDSI/ArachneNodeAPI/wiki/DataNode-Setup-with-Docker-(Mac-Linux))
+* [DataNode Setup with Docker (Mac or Linux)](https://github.com/OHDSI/ArachneNodeAPI/wiki/DataNode-Setup-with-Docker-(Mac-Linux))
 * DataNode Setup with Docker (Windows)
 * ARACHNE DataNode authentication methods configuration
 * ARACHNE DataNode datasource configuration
