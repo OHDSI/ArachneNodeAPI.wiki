@@ -107,7 +107,7 @@ docker create --name datanode \
 -v /tmp:/tmp \
 -v /var/run/docker.sock:/var/run/docker.sock  \
 --env-file /opt/datanode/datanode.env \
-odysseusinc/arachne-datanode-ce:1.15.0
+odysseusinc/arachne-datanode-ce:1.16.0
 ```
 
 And start container:
