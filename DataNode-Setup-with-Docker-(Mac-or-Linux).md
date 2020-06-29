@@ -119,7 +119,7 @@ docker start datanode
 
 Pull Docker image:
 ```
-docker pull odysseusinc/execution_engine:1.16.0
+docker pull odysseusinc/execution_engine:1.16.1
 ```
 
 Create Docker container:
@@ -132,7 +132,7 @@ docker create \
 -p 127.0.0.1:8888:8888 \
 -v /tmp:/tmp \
 -e "server.servlet.session.timeout=600s" \
-odysseusinc/execution_engine:1.16.0
+odysseusinc/execution_engine:1.16.1
 ```
 
 And start container:
