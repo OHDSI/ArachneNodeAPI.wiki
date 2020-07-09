@@ -105,7 +105,6 @@ docker create --name datanode  `
 -v datanode_postgresql_etc:/etc/postgresql  `
 -v datanode_files:/var/arachne/files  `
 -v datanode_tmp:/tmp `
--v /tmp:/tmp  `
 -v /var/run/docker.sock:/var/run/docker.sock   `
 --env-file "c:\datanode-ce\datanode.env"  `
 odysseusinc/arachne-datanode-ce:1.16.0
