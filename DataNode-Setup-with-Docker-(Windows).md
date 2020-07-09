@@ -142,7 +142,7 @@ odysseusinc/execution_engine:1.16.1
 
 And start container:
 ```
-docker start execution_engine
+docker start execution-engine
 ```
 
 ## UI Access
