@@ -58,7 +58,7 @@ datasource.healthcheck.period=600000
 
 # Execution Engine Parameters
 executionEngine.protocol=https
-executionEngine.host=execution_engine
+executionEngine.host=execution-engine
 executionEngine.port=8888
 executionEngine.analysisUri=/api/v1/analyze
 
