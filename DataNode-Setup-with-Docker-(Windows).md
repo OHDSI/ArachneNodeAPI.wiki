@@ -149,7 +149,10 @@ docker start execution-engine
 
 After both applications are installed you can access users web interface:
 ```
-http://<my.host.name> or if you configured on your local machine, use http://localhost
+http://<my.host.name> 
 ```
-
+or if you configured on your local machine, use 
+```
+http://localhost
+```
 Open ARACHNE DataNode URL in browsers and login with your AD account. 
