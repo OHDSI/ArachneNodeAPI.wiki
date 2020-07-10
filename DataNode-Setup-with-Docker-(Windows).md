@@ -45,7 +45,7 @@ cd c:\datanode-ce
 
 ```
 datanode_runMode=STANDALONE
-datanode.baseURL=http://localhost
+datanode.baseURL=http://<my.host.name> # In case of localhost, use http://host.docker.internal
 datanode.port=80
 server.ssl.enabled=false
 ACHILES_STARTUP=0
@@ -149,7 +149,7 @@ docker start execution-engine
 
 After both applications are installed you can access users web interface:
 ```
-http://localhost
+http://<my.host.name> or if you configured on your local machine, use http://localhost
 ```
 
 Open ARACHNE DataNode URL in browsers and login with your AD account. 
