@@ -91,7 +91,7 @@ Edit properties and save file.
 
 Pull Docker image:
 ```
-docker pull odysseusinc/arachne-datanode-ce:1.17.1
+docker pull odysseusinc/arachne-datanode-ce:1.19.1
 ```
 
 Create container with the following command:
@@ -119,7 +119,7 @@ docker start datanode
 
 Pull Docker image:
 ```
-docker pull odysseusinc/execution_engine:1.17.1
+docker pull odysseusinc/execution_engine:1.19.1
 ```
 
 Create Docker volume:
