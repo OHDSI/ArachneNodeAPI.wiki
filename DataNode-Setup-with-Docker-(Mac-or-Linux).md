@@ -91,7 +91,7 @@ Edit properties and save file.
 
 Pull Docker image:
 ```
-docker pull odysseusinc/arachne-datanode-ce:1.17.1
+docker pull odysseusinc/arachne-datanode-ce:1.19.1
 ```
 
 Create container with the following command:
@@ -107,7 +107,7 @@ docker create --name datanode \
 -v /tmp:/tmp \
 -v /var/run/docker.sock:/var/run/docker.sock  \
 --env-file /opt/datanode/datanode.env \
-odysseusinc/arachne-datanode-ce:1.17.1
+odysseusinc/arachne-datanode-ce:1.19.1
 ```
 
 And start container:
@@ -119,7 +119,7 @@ docker start datanode
 
 Pull Docker image:
 ```
-docker pull odysseusinc/execution_engine:1.17.1
+docker pull odysseusinc/execution_engine:1.19.1
 ```
 
 Create Docker container:
@@ -132,7 +132,7 @@ docker create \
 -p 127.0.0.1:8888:8888 \
 -v /tmp:/tmp \
 -e "server.servlet.session.timeout=600s" \
-odysseusinc/execution_engine:1.17.1
+odysseusinc/execution_engine:1.19.1
 ```
 
 And start container:
